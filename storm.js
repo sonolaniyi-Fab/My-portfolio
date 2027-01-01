@@ -8,12 +8,11 @@ const P = (who, w = '', css = '') => `<i data-p="${who}" style="${w ? '--w:' + w
 const VIEW = {
   cravespot: { who: 'femi_shout', at: 'cravespot.store', p: [['Home', '', 'cr_home', 'cr_m_home', 'crave-desk', 'crave-phone'], ['Naija Kitchen', '/naija', 'cr_naija', 'cr_m_naija']] },
   ajala: { who: 'rider', at: 'ajala.live', p: [['Home', '', 'web_desk', 'web_mob_clean']] },
-  spotshop: { who: 'sitter', at: 'spotshop.org', p: [['Home', '', 'ss_home', 'ss_m_home'], ['Shop', '/shop', 'ss_shop', 'ss_m_shop'], ['Cars', '/product-category/cars', 'ss_cars', 'ss_m_cars'], ['Car listing', '/product/honda-crosstour-2010', 'ss_product', 'ss_m_product'], ['Guides', '/guides', 'ss_guides', 'ss_m_guides']] },
+  spotshop: { who: 'sitter', at: 'spotshop.org', p: [['Home', '', 'ss_home', 'ss_m_home'], ['Shop', '/shop', 'ss_shop', 'ss_m_shop'], ['Cars', '/product-category/cars', 'ss_cars', 'ss_m_cars'], ['Guides', '/guides', 'ss_guides', 'ss_m_guides']] },
   arese: { who: 'camera', at: 'arese.fit', p: [['Home', '', 'ar_home', 'ar_m_home'], ['Shop', '/shop', 'ar_shop', 'ar_m_shop'], ['Product', '/product/adidas-campus', 'ar_product', 'ar_m_product'], ['Cart and menu', '/cart', 'ar_cart', 'ar_m_menu'], ['Checkout', '/checkout', 'ar_checkout', 'ar_m_checkout']] },
-  pickget: { who: 'carrier', at: 'pickandget.com.ng', p: [['Home', '', 'pg_home', 'pg_m_home'], ['Product page', '/arctic-air-pocket-chill', 'pg_product', 'pg_m_product'], ['Earbuds page', '/2in1-bluetooth-ear-buds', 'pg_buds', 'pg_m_buds'], ['About', '/about-us', 'pg_about', 'pg_m_about'], ['FAQs', '/faqs', 'pg_faqs', 'pg_m_faqs']] },
+  pickget: { who: 'carrier', at: 'pickandget.com.ng', p: [['Home', '', 'pg_home', 'pg_m_home'], ['About', '/about-us', 'pg_about', 'pg_m_about'], ['FAQs', '/faqs', 'pg_faqs', 'pg_m_faqs']] },
 };
 const APP = [['app_home', 'Find a route'], ['app_planner', 'Plan a journey'], ['app_brief', 'Route brief'], ['app_journey', 'One step at a time'], ['app_grid', 'The Grid: live road reports'], ['app_report', 'Report the road'], ['app_done', 'You made it']];
-const FUNNEL = [['spot_blender', 'Rechargeable blender'], ['spot_dryer', 'Foldable clothes dryer'], ['spot_confirm', 'Order confirmation']];
 const DO = [
   ['femi_lap', 'Business websites', 'A fast site that makes you look established and makes it easy to contact you. Good for clinics, schools, dealers, restaurants and consultants.', ['Works on cheap phones and slow data', 'WhatsApp, call and map buttons', 'Found on Google']],
   ['carrier', 'Online stores', 'A store that takes orders and payments without you chasing screenshots on WhatsApp. I built and run my own, so I know what gets orders.', ['Cash on delivery or card', 'Product pages built to sell', 'Pixel and tracking set up']],
@@ -23,18 +22,18 @@ const DO = [
   ['painter', 'Care after launch', "I don't disappear after launch. Updates, fixes and small changes, so your site keeps working.", ['Hosting and domain help', 'Monthly care plan, optional', 'Training so you can edit it']],
 ];
 const RES = [
-  [1095, 'orders', 'Rechargeable blender, in four months. ₦996,525 in ads, or ₦910 for each order.', 'clamp(76px,26.5vw,372px)', P('girl', 'max(.52em,86px)', 'right:1%;bottom:calc(.73em - var(--w)*.2)') + P('sitter', 'max(.44em,74px)', 'left:-.02em;bottom:calc(.673em - var(--w)*.39)')],
-  [110, 'enquiries', 'Car listing. ₦22,226 in ads, or ₦202 for each enquiry. 19% of views became clicks.', 'clamp(80px,18vw,260px)', P('femi_shout', 'max(.66em,104px)', 'right:calc(var(--w)*-.94);bottom:calc(var(--w)*-.09)')],
-  [93, 'orders', 'Foldable fan. ₦48,098 in ads, or ₦517 for each order.', 'clamp(80px,18vw,260px)', P('rider', 'max(.6em,96px)', 'right:calc(var(--w)*-.92);bottom:calc(var(--w)*-.09)')],
+  [1095, 'orders', 'One product, in four months. ₦996,525 in ads, or ₦910 for each order.', 'clamp(76px,26.5vw,372px)', P('girl', 'max(.52em,86px)', 'right:1%;bottom:calc(.73em - var(--w)*.2)') + P('sitter', 'max(.44em,74px)', 'left:-.02em;bottom:calc(.673em - var(--w)*.39)')],
+  [110, 'enquiries', 'A high-price item, sold by enquiry. ₦22,226 in ads, or ₦202 for each enquiry. 19% of views became clicks.', 'clamp(80px,18vw,260px)', P('femi_shout', 'max(.66em,104px)', 'right:calc(var(--w)*-.94);bottom:calc(var(--w)*-.09)')],
+  [93, 'orders', 'A second product. ₦48,098 in ads, or ₦517 for each order.', 'clamp(80px,18vw,260px)', P('rider', 'max(.6em,96px)', 'right:calc(var(--w)*-.92);bottom:calc(var(--w)*-.09)')],
 ];
 const GOALS = [
-  ['Sales', 910, 'orders', 'Rechargeable blender: 1,095 orders at ₦910 each.'],
-  ['WhatsApp chats', 114, 'people messaging you', 'PS4 campaign: 35 WhatsApp conversations at ₦114 each.'],
-  ['Enquiries', 202, 'enquiries', 'Car listing: 110 website enquiries at ₦202 each. A small test for another car cost ₦1,331 each.'],
-  ['Visitors', 11, 'page visits', 'Range Rover listing: 347 product page visits at ₦11 each.'],
+  ['Sales', 910, 'orders', 'One product: 1,095 orders at ₦910 each.'],
+  ['WhatsApp chats', 114, 'people messaging you', 'A chat campaign: 35 WhatsApp conversations at ₦114 each.'],
+  ['Enquiries', 202, 'enquiries', 'A high-price item: 110 website enquiries at ₦202 each. A small test for a similar item cost ₦1,331 each.'],
+  ['Visitors', 11, 'page visits', 'Another high-price item: 347 product page visits at ₦11 each.'],
 ];
-const ADS = [['ad-kitchen-pepper', 'No light? No problem.', 'Blender ad'], ['ad-one-tap', 'One tap', 'Blender ad'], ['ad-aunty-rugs', 'Aunty rates our rugs', 'Spotshop social video'], ['ad-ajala', 'Get the app', 'Àjàlá social video']];
-const TB = [['FROST', 513, '₦483', '₦247,923', '202,053', '402,427', '₦616', '2.81%'], ['FROST LAG', 244, '₦411', '₦100,254', '128,079', '190,320', '₦527', '2.49%'], ['FROST abj', 232, '₦887', '₦205,809', '183,049', '353,345', '₦582', '1.70%'], ['FOLDABLE FAN', 93, '₦517', '₦48,098', '43,033', '68,056', '₦707', '2.71%'], ['LAMP LAG', 73, '₦455', '₦33,204', '28,698', '40,283', '₦824', '2.56%']];
+const ADS = [['ad-ajala', 'Get the app', 'Àjàlá social video']];
+const TB = [['Campaign 1', 513, '₦483', '₦247,923', '202,053', '402,427', '₦616', '2.81%'], ['Campaign 2', 244, '₦411', '₦100,254', '128,079', '190,320', '₦527', '2.49%'], ['Campaign 3', 232, '₦887', '₦205,809', '183,049', '353,345', '₦582', '1.70%'], ['Campaign 4', 93, '₦517', '₦48,098', '43,033', '68,056', '₦707', '2.71%'], ['Campaign 5', 73, '₦455', '₦33,204', '28,698', '40,283', '₦824', '2.56%']];
 
 /* ---------- fill the page ---------- */
 $('#yr').textContent = new Date().getFullYear();
@@ -55,7 +54,6 @@ $$('[data-view]').forEach(el => {
   };
   $$('.tabs button', el).forEach((t, k) => t.onclick = () => show(k)); const fb = $('.bbar button', el); if (fb) fb.onclick = () => { const ms = $$('.scr video', el), go = ms.every(m => m.paused); ms.forEach(m => { if (go) { delete el.dataset.held; vio.unobserve(m); m.play().then(() => { if (!still) vio.observe(m); }).catch(() => {}); } else { el.dataset.held = 1; vio.unobserve(m); m.pause(); } }); }; const near = new IntersectionObserver(([e]) => { if (e.isIntersecting) { near.disconnect(); if (!$('.scr img', el).getAttribute('src')) show(0, true); } }, { rootMargin: '900px' }); near.observe(el);
 });
-$('#funnels').innerHTML = FUNNEL.map(f => `<figure><div class="mob"><div class="scr" tabindex="0" role="group" aria-label="${f[1]} page, scrollable"><img src="img/${f[0]}.webp" alt="${f[1]} page" loading="lazy"></div></div><figcaption>${f[1]}</figcaption></figure>`).join('');
 $('#strip').innerHTML = APP.map(a => `<img src="img/${a[0]}.webp" alt="Àjàlá app: ${a[1]}" loading="lazy">`).join('');
 $('#stand').innerHTML = DO.map(d => P(d[0])).join('');
 $('#dol').innerHTML = DO.map((d, i) => `<li><button aria-expanded="${!i}"><span class="big">${d[1]}</span></button><div><div><p>${d[2]}</p><ul>${d[3].map(x => `<li>${x}</li>`).join('')}</ul></div></div></li>`).join('');
