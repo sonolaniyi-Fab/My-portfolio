@@ -20,7 +20,7 @@
 <meta name="theme-color" content="#2C3540">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="crew/scene.webp"><link rel="preload" as="image" href="crew/mv-painter.webp"><link rel="preload" as="image" href="crew/mv-sitter.webp"><link rel="preload" as="image" href="crew/mv-hood.webp"><link rel="preload" as="image" href="crew/mv-shout.webp"><link rel="stylesheet" href="storm.css">
+<link rel="preload" as="image" href="crew/scene.webp"><link rel="preload" as="image" href="crew/mv-painter.webp"><link rel="preload" as="image" href="crew/mv-sitter.webp"><link rel="preload" as="image" href="crew/mv-hood.webp"><link rel="preload" as="image" href="crew/mv-shout.webp"><link rel="stylesheet" href="storm.css"><link rel="stylesheet" href="ads-sim.css">
 <script>try{const d=document.documentElement.dataset;if(localStorage.getItem('sky')==='clear')d.sky='clear';if(localStorage.getItem('mode')==='night')d.mode='night'}catch(e){}</script>
 </head>
 <body>
@@ -113,7 +113,13 @@
 <section class="do" id="services"><div class="wrap"><h2>One person for the whole job.</h2><p class="lead">Most agencies hand you a nice-looking site and walk away. I've spent years running paid ads for online stores, where a page either makes money or gets switched off. That is the standard I build to.</p>
   <div class="g"><div class="stand" id="stand"></div><ul id="dol"></ul></div></div></section>
 
-<section class="res" id="results"><div class="wrap"><h2>What my ads brought in.</h2><div id="nums"></div></div>
+<section class="res" id="results"><div class="wrap"><h2>What my ads brought in.</h2><!--sim--><h3 class="sub am-sub">Watch 1,000 views become orders.</h3><p class="lead">This is how my ads work on Facebook and Instagram, whatever you sell. Every little person is one view, and the numbers come from ads I have run.</p>
+<div class="am" id="am-sim"><div class="am-sc" id="am-sc"><canvas id="am-cv" role="img" aria-label="A crowd of 1,000 little people. Some tap the ad, fewer see the shop open, and one or two come out with a parcel."></canvas>
+<div class="am-ph am-l"><video id="am-ad" src="video/ad-one-tap.mp4" poster="video/ad-one-tap.jpg" muted loop playsinline preload="none" aria-label="A blender ad I made"></video><svg viewBox="0 0 90 160" role="img" aria-label="Drawing of a foldable fan"><rect width="90" height="160" fill="#FFD21F"/><g fill="none" stroke="#1b222a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M45 94v18l-14 12 14 12M26 140h38"/></g><circle cx="45" cy="62" r="33" fill="#fff" stroke="#1b222a" stroke-width="4"/><g class="am-bl" fill="#2C3540"><path d="M45 62c-4-10-6-24 4-26 10 0 8 16-4 26z"/><path d="M45 62c-4-10-6-24 4-26 10 0 8 16-4 26z" transform="rotate(90 45 62)"/><path d="M45 62c-4-10-6-24 4-26 10 0 8 16-4 26z" transform="rotate(180 45 62)"/><path d="M45 62c-4-10-6-24 4-26 10 0 8 16-4 26z" transform="rotate(270 45 62)"/></g><circle cx="45" cy="62" r="5" fill="#1b222a"/></svg></div><div class="am-ph am-r"><img src="img/sim_shop.webp" loading="lazy" alt="The blender page on spotshop.org"></div>
+<div class="am-cap" aria-live="polite"><b id="am-big"></b><span id="am-say"></span></div></div>
+<div class="am-st" id="am-st" role="group" aria-label="Steps"></div>
+<div class="am-ct"><button class="am-b" id="am-go">Start the ad</button><button class="am-b am-dk" id="am-ten" aria-pressed="false">Spend ₦10,000</button><button class="am-b am-dk" id="am-all" aria-pressed="false">Show all buyers</button><div class="am-sw" role="group" aria-label="Campaign"><span>Example:</span><button data-c="main" aria-pressed="true">Blender</button><button data-c="fan" aria-pressed="false">Foldable fan</button><button data-c="first" aria-pressed="false">First blender test</button></div></div></div>
+<p class="fine" id="am-src"></p><!--/sim--><div id="nums"></div></div>
   <div class="roll" id="roll" aria-hidden="true"><i class="pushy" data-p="push"></i><img src="crew/coin.webp" alt="" width="400" height="400"></div>
   <div class="wrap"><p class="fine">From my Meta Ads Manager. Blender and car: 15 August to 13 December 2026. An order is a purchase Meta tracked on the shop. Buyers pay on delivery, so a few were not collected.</p>
   <div class="goal"><div><h3>What could your budget bring?</h3><p>Pick what you want from your ads. These are the real costs I have paid for each kind of result.</p><div class="tabs" id="goaltabs" role="group" aria-label="Your goal"></div>
@@ -166,5 +172,5 @@
   <div class="base"><span>© <span id="yr">2026</span> Oluwafemi Abraham Olaniyi</span><span>Designed and built by me in Lagos, Nigeria</span></div></footer>
 <a class="wafloat" id="waf" href="https://wa.me/2348105464346?text=Hi%20Femi%2C%20I%20saw%20your%20portfolio%20and%20I%27d%20like%20a%20quote" target="_blank" rel="noopener">WhatsApp me</a>
 <a class="qbar" id="qbar" href="#yourquote"><span>Your quote <b></b></span><span>See and send it</span></a>
-<script src="prices.js"></script><script src="storm.js"></script><script src="quote.js"></script>
+<script src="prices.js"></script><script src="storm.js"></script><script src="quote.js"></script><script src="ads-sim.js"></script>
 </body></html>
