@@ -23,12 +23,12 @@ const DO = [
   ['painter', 'Care after launch', "I don't disappear after launch. Updates, fixes and small changes, so your site keeps working.", ['Hosting and domain help', 'Monthly care plan, optional', 'Training so you can edit it']],
 ];
 const RES = [
-  [1095, 'orders', 'Rechargeable blender, in four months. ₦996,525 in ads, or ₦910 for each order.', 'clamp(76px,26.5vw,372px)', P('girl', 'max(.52em,86px)', 'right:1%;bottom:calc(.73em - var(--w)*.2)') + P('sitter', 'max(.44em,74px)', 'left:-.02em;bottom:calc(.673em - var(--w)*.39)')],
-  [110, 'enquiries', 'Car listing. ₦22,226 in ads, or ₦202 for each enquiry. 19% of views became clicks.', 'clamp(80px,18vw,260px)', P('femi_shout', 'max(.66em,104px)', 'right:calc(var(--w)*-.94);bottom:calc(var(--w)*-.09)')],
-  [93, 'orders', 'Foldable fan. ₦48,098 in ads, or ₦517 for each order.', 'clamp(80px,18vw,260px)', P('rider', 'max(.6em,96px)', 'right:calc(var(--w)*-.92);bottom:calc(var(--w)*-.09)')],
+  [1637, 'orders', 'Rechargeable blender, two campaigns.', 'clamp(76px,26.5vw,372px)', P('girl', 'max(.52em,86px)', 'right:1%;bottom:calc(.73em - var(--w)*.2)') + P('sitter', 'max(.44em,74px)', 'left:-.02em;bottom:calc(.673em - var(--w)*.39)'), [['Views','1,157,285'],['People reached','401,745'],['Time','13 weeks'],['Orders a day','about 18'],['Ads for each order','₦862']]],
+  [110, 'enquiries', 'Car listing. 19% of views became clicks.', 'clamp(80px,18vw,260px)', P('femi_shout', 'max(.66em,104px)', 'right:calc(var(--w)*-.94);bottom:calc(var(--w)*-.09)'), [['Views','7,094'],['People reached','5,167'],['Ads for each enquiry','₦202']]],
+  [93, 'orders', 'Foldable fan.', 'clamp(80px,18vw,260px)', P('rider', 'max(.6em,96px)', 'right:calc(var(--w)*-.92);bottom:calc(var(--w)*-.09)'), [['Views','68,056'],['People reached','43,033'],['Ads for each order','₦517']]],
 ];
 const GOALS = [
-  ['Sales', 910, 'orders', 'Rechargeable blender: 1,095 orders at ₦910 each.'],
+  ['Sales', 862, 'orders', 'Rechargeable blender: 1,637 orders at ₦862 each.'],
   ['WhatsApp chats', 114, 'people messaging you', 'PS4 campaign: 35 WhatsApp conversations at ₦114 each.'],
   ['Enquiries', 202, 'enquiries', 'Car listing: 110 website enquiries at ₦202 each. A small test for another car cost ₦1,331 each.'],
   ['Visitors', 11, 'page visits', 'Range Rover listing: 347 product page visits at ₦11 each.'],
@@ -61,7 +61,7 @@ $('#stand').innerHTML = DO.map(d => P(d[0])).join('');
 $('#dol').innerHTML = DO.map((d, i) => `<li><button aria-expanded="${!i}"><span class="big">${d[1]}</span></button><div><div><p>${d[2]}</p><ul>${d[3].map(x => `<li>${x}</li>`).join('')}</ul></div></div></li>`).join('');
 const pick = i => { $$('#dol>li').forEach((l, k) => { l.classList.toggle('on', k === i); $('button', l).setAttribute('aria-expanded', k === i); }); $$('#stand>i').forEach((x, k) => x.classList.toggle('on', k === i)); };
 $$('#dol>li>button').forEach((b, i) => b.onclick = () => pick(i)); pick(0);
-$('#nums').innerHTML = RES.map(r => `<div class="num"><div class="big" style="--s:${r[3]}">${r[0].toLocaleString('en')}${r[4]}</div><p><b>${r[1]}</b>${r[2]}</p></div>`).join('');
+$('#nums').innerHTML = RES.map(r => `<div class="num"><div class="big" style="--s:${r[3]}">${r[0].toLocaleString('en')}${r[4]}</div><p><b>${r[1]}</b>${r[2]}<span class="kv">${r[5].map(k => `<span>${k[0]}</span><strong>${k[1]}</strong>`).join('')}</span></p></div>`).join('');
 $('#ads').innerHTML = ADS.map(a => `<button aria-label="Play the ad: ${a[1]}"><video src="video/${a[0]}.mp4" poster="video/${a[0]}.jpg" preload="none" playsinline loop></video><span>${a[1]}<small>${a[2]}</small></span></button>`).join('');
 $('#tb').innerHTML = TB.map(r => `<tr>${r.map(c => `<td>${c}</td>`).join('')}</tr>`).join('');
 $('#pl').innerHTML = LIST.map(g => `<section><h3>${g.t}</h3><p>${g.note}</p><ul>${g.rows.map(x => `<li><details class="pr${x.best ? ' best' : ''}"${x.best ? ' open' : ''}><summary><span class="n">${x.name}</span><span class="d">${x.what}</span><span class="v">${x.fixed || x.n2 ? '' : '<small>from</small>'}${tag(x)}${x.mo ? '<small>a month</small>' : ''}</span></summary><ul>${x.inc.map(i => `<li>${i}</li>`).join('')}</ul></details></li>`).join('')}</ul></section>`).join('');
